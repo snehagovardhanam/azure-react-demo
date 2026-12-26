@@ -32,19 +32,6 @@ import appStore from './utils/appStore';
 
 const Grocery = lazy(() => import('./components/Grocery'));
 
-const RestaurantCard = () => {
-  return (
-    <div className='res-card'>
-      <img className="res-logo" alt="food" src="https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/6/17/6def0f0f-9e6c-45c0-b5e6-05af750f27b5_795906.JPG" />
-       <h3>Meghana Foods</h3>
-       <h4>Biryani, North Indian, Asian</h4>
-       <h4>4.4 stars</h4>
-      <h4>38 minutes</h4>
-    </div>
-  )
-}
-
-
 function App() {
   return (
     <Provider store={appStore}>

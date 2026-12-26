@@ -1,5 +1,4 @@
 
-import resList from '../utils/mockData';
 import Shimmer from './Shimmer';
 import { useEffect, useState } from 'react';
 import RestaurantCard, {withPromotedLabel} from './RestaurantCard';
@@ -15,16 +14,16 @@ const Body = () => {
   const RestaurantCardPromoted = withPromotedLabel(RestaurantCard);
 
   useEffect(() => {
-    fetchData();
-  },[]);
-
-  const fetchData = async () => {
+    const fetchData = async () => {
       const data = await fetch("https://namastedev.com/api/v1/listRestaurants");
       const json = await data.json();
       const restaurantData = json.data.data.cards[1]?.card?.card?.gridElements?.infoWithStyle?.restaurants;
       setListOfRestaurants(restaurantData);
       setFilteredRestaurants(restaurantData);
-  }
+    };
+
+    fetchData();
+  }, []);
 
   const onlineStatus = useOnlineStatus();
 
