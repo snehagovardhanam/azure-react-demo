@@ -1,7 +1,6 @@
 import React, {useState, useContext} from 'react';
 import { LOGO_URL } from '../utils/constants';
 import { Link } from 'react-router-dom';
-import About from './About';
 import useOnlineStatus from '../utils/useOnlineStatus';
 import UserContext from '../utils/UserContext.js';
 import { useSelector } from 'react-redux';
